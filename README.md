@@ -2,6 +2,7 @@
 
 > **Built for the UnsaidTalks AI-Powered Career Development Platform Hackathon**  
 > **Team:** Sukanya & Team CAREERLY  
+> **Live App:** [https://careerly-ai-cnoo.onrender.com/](https://careerly-ai-cnoo.onrender.com/)  
 > **Date:** 29 November 2026  
 
 ---
@@ -88,9 +89,10 @@ CAREERLY leverages the `@google/genai` TypeScript SDK on the server-side (`serve
 
 ---
 
-## 🎥 Working Demonstration Video
+## 🎥 Live App & Demonstration Video
 
-> *Mandatory Hackathon Video Link*: [Watch CAREERLY Demo Video (Google Drive / Loom)](https://drive.google.com/file/d/your-demo-video-link/view?usp=sharing)
+> **🌐 Live Deployment**: [https://careerly-ai-cnoo.onrender.com/](https://careerly-ai-cnoo.onrender.com/)  
+> **🎬 Demo Video**: [Watch CAREERLY Demo Video](https://drive.google.com/file/d/your-demo-video-link/view?usp=sharing)
 
 ---
 
